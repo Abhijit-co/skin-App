@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skin Diseases Info</title>
+    <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <!-- Animate.css -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet"/>
+  <style>
+   body {
+  background-color: #7e001b;
+  font-family: Arial, sans-serif;
+  color: #000;
+  padding-top: 80px; /* Padding to avoid overlap with fixed navbar */
+  padding-left: 20px;
+  padding-right: 20px;
+}
+
+.navbar {
+  padding: 15px 30px; /* Adds space inside navbar */
+}
+
+.header {
+  margin-bottom: 30px; /* Adds space below navbar */
+}
+
+.container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+    .card {
+      background-color: #d0c0ec;
+      border-radius: 15px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      overflow: hidden;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+    }
+    .container .card:last-child {
+      grid-column: 1 / -1;
+      width: 50%;
+      justify-self: center;
+    }
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+    .title {
+      background-color: #920029;
+      color: white;
+      padding: 10px;
+      text-align: center;
+      font-weight: bold;
+    }
+    .section {
+      padding: 15px;
+      background: white;
+      margin: 10px;
+      border-radius: 10px;
+    }
+    .precautions {
+      background-color: #1da1f2;
+      color: white;
+      padding: 10px;
+      margin: 10px;
+      border-radius: 10px;
+      font-weight: bold;
+    }
+    .precautions strong{
+        color: Black;
+    }
+    .youtube {
+      background-color: #ff4136;
+      color: white;
+      text-align: center;
+      padding: 10px;
+      margin: 10px;
+      border-radius: 10px;
+    }
+    .youtube a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+ <div class="header">
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#"><i class="bi bi-heart-pulse-fill"></i> Skin Disease Detection</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse animate__animated animate__fadeInRight" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+          <a class="nav-link active" href="/index"><i class="bi bi-house-fill"></i> Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="/classification1"><i class="bi bi-activity"></i> Skin Diseases</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+    </nav>
+</div> 
+
+<div class="text-center my-4 animate__animated animate__fadeInDown">
+  <strong class="fs-3 border-bottom border-3 border-primary pb-2 text-white">
+    Type of Skin Disease
+  </strong>
+</div>
+
+<div class="container">
+  <div class="card">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSAZlA2NUOzo8Y2HsPkHOTQvs_lASlKq0pqA&s" alt="Chickenpox">
+    <div class="title">Chickenpox</div>
+    <div class="section"><strong>Information:</strong><br>Highly contagious viral infection causing an itchy rash and red spots or blisters all over the body.</div>
+    <div class="precautions"><strong>Precautions:</strong><br>Stay isolated, avoid scratching, keep skin clean, use calming lotions.</div>
+    <div class="youtube"><a href="https://youtu.be/D-zaKmcXm8w?si=CAdLEP-iY-8Oex-D" target="_blank"><i class="bi bi-play-circle-fill"></i>YouTube Video</a></div>
+  </div>
+
+  <div class="card">
+    <img src="https://www.physiciansfootcare.com/media/k2/items/cache/c987a1b31fd3f1f08322280ca0954f48_XL.jpg" alt="Nail Fungus">
+    <div class="title">Nail Fungus</div>
+    <div class="section"><strong>Information:</strong><br>Fungal infection that affects toenails or fingernails, causing them to become discolored, thick, and brittle.</div>
+    <div class="precautions"><strong>Precautions:</strong><br>Keep nails dry and clean, avoid barefoot walking in moist areas, use antifungal medication.</div>
+    <div class="youtube"><a href="https://youtu.be/_KMor7VZGvk?si=LlExsxM2TWqaQ3qA" target="_blank"><i class="bi bi-play-circle-fill"></i>YouTube Video</a></div>
+  </div>
+
+  <div class="card">
+    <img src="https://www.verywellhealth.com/thmb/gi3r_JECpRMth0JU0y87cVF28b0=/4000x2667/filters:no_upscale():max_bytes(150000):strip_icc()/VWH-DermNetNZ-ImpetigoEcthyma-01-a953e92c8b734bd299bfbaf08080ec3a.jpg" alt="Impetigo">
+    <div class="title">Impetigo</div>
+    <div class="section"><strong>Information:</strong><br>Common and highly contagious skin infection that causes sores and blisters, mostly in young children.</div>
+    <div class="precautions"><strong>Precautions:</strong><br>Maintain hygiene, wash affected area, avoid sharing personal items, use prescribed antibiotics.</div>
+    <div class="youtube"><a href="https://youtu.be/BVJdP5sq_Ug?si=SfmkMZbQ5SzohPwf" target="_blank"><i class="bi bi-play-circle-fill"></i>YouTube Video</a></div>
+  </div>
+
+  <div class="card">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTeyU0u46En9wxvzD_Wc25ZbQfhc8keTo_XsA&s" alt="Shingles">
+    <div class="title">Shingles</div>
+    <div class="section"><strong>Information:</strong><br>Viral infection causing a painful rash, often with blisters, due to reactivation of the chickenpox virus.</div>
+    <div class="precautions"><strong>Precautions:</strong><br>Avoid contact with others during outbreaks, manage pain, keep rash clean and dry.</div>
+    <div class="youtube"><a href="https://youtu.be/eujuPbnVb1w?si=nOk906BQmdW5VhiP" target="_blank"><i class="bi bi-play-circle-fill"></i>YouTube Video</a></div>
+  </div>
+
+  <div class="card">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7qeBpD3CAJckvGrBcy1-MifpmzX1SrMFeHg&s" alt="Cutaneous Larva Migrans">
+    <div class="title">Cutaneous Larva Migrans</div>
+    <div class="section"><strong>Information:</strong><br>Skin infection caused by hookworm larvae, creating winding, snake-like red tracks under the skin.</div>
+    <div class="precautions"><strong>Precautions:</strong><br>Avoid walking barefoot on sandy or moist soil, use antiparasitic medication, keep area clean.</div>
+    <div class="youtube"><a href="https://youtu.be/tDbEXNAtvSY?si=yTrCtGJ3ZtQxW2D5" target="_blank"><i class="bi bi-play-circle-fill"></i>YouTube Video</a></div>
+  </div>
+</div>
+
+</body>
+</html>
